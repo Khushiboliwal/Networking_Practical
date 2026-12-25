@@ -1,0 +1,48 @@
+Gyan Setu Classes – Network Topologies Practical Proof
+
+Task 1: Star Topology
+- Device: 1 Cisco 2960 Switch (SW-STAR) and 4 PCs.
+- IP Address Range: 192.168.70.11 – 192.168.70.14
+- Subnet Mask: 255.255.255.0
+- Connectivity Test: Successful.
+- Cable Failure Test: STAR-PC4 cable disconnected.
+- Result: STAR-PC1 successfully pinged STAR-PC2.
+- Status: PASS.
+
+Task 2: Bus Topology
+- Devices: 3 Hub-PT devices (HUB-A, HUB-B, HUB-C) and 3 PCs.
+- IP Address Range: 192.168.71.11 – 192.168.71.13
+- Subnet Mask: 255.255.255.0
+- Connectivity Test: BUS-PC1 successfully pinged BUS-PC3.
+- Cable Failure Test: HUB-A to HUB-B cable disconnected.
+- Result: Request timed out.
+- Status: PASS.
+
+Task 3: Ring Topology
+- Devices: 4 Cisco 2960 Switches (SW-R1 to SW-R4) and 4 PCs.
+- IP Address Range: 192.168.72.11 – 192.168.72.14
+- Subnet Mask: 255.255.255.0
+- Connectivity Test: RING-PC1 successfully pinged RING-PC3.
+- STP: One redundant link blocked automatically.
+- Status: PASS.
+
+Task 4: Full Mesh and Cable Failure Testing
+- Added diagonal connections:
+  1. SW-R1 Fa0/2 to SW-R3 Fa0/2.
+  2. SW-R2 Fa0/2 to SW-R4 Fa0/2.
+
+Cable Failure Tests
+1. Bus: HUB-A to HUB-B disconnected.
+   Result: Request timed out.
+2. Star: STAR-PC4 cable disconnected.
+   Result: STAR-PC1 successfully pinged STAR-PC2.
+3. Ring/Full Mesh: SW-R1 to SW-R2 disconnected.
+   Result: RING-PC2 successfully pinged RING-PC4.
+
+Final Result
+All three network topologies were created and tested successfully. Full Mesh connectivity and cable failure recovery were verified.
+
+Packet Tracer File: coaching_topologies.pkt
+Proof File: coaching_topologies_proof.txt
+
+Overall Status: COMPLETED

@@ -1,0 +1,321 @@
+Practical 1: Outbound ICMP Ping Blocking
+Organization: Navkar Tax Associates
+
+1. Checked network configuration:
+Command: ipconfig
+Default Gateway: 10.133.209.173
+
+2. Initial ping test:
+Command: ping 10.133.209.173
+Result: Reply from 10.133.209.173
+
+3. Created outbound firewall rule:
+Command:
+netsh advfirewall firewall add rule name="tops_block_ping_out" dir=out action=block protocol="icmpv4:8,any"
+Output: Ok.
+
+4. Tested blocked ping:
+Command: ping 10.133.209.173
+Output: General failure.
+
+5. Disabled firewall rule:
+Command:
+netsh advfirewall firewall set rule name="tops_block_ping_out" new enable=no
+Output: Updated 2 rule(s). Ok.
+
+6. Final ping test:
+Command: ping 10.133.209.173
+Result: Ping working successfully after disabling the rule.
+
+
+Practical 2: Blocking nslookup Program
+Organization: Navkar Tax Associates
+
+1. Initial DNS lookup:
+Command: nslookup example.com
+Result: DNS lookup successful.
+
+2. Created outbound program firewall rule:
+Command:
+netsh advfirewall firewall add rule name="tops_block_nslookup_out" dir=out action=block program="C:\Windows\System32\nslookup.exe"
+Output: Ok.
+
+3. Blocked DNS lookup:
+Command: nslookup example.com
+Result: DNS request timed out.
+
+4. Ping verification:
+Command: ping 10.133.209.173
+Result: Ping successful while nslookup was blocked.
+
+
+Practical 3: Allow Trusted Colleague to Ping Laptop
+Organization: Navkar Tax Associates
+
+1. Devices connected to the same personal hotspot.
+
+Helper Android IP: 10.133.209.78
+Laptop IP: 10.133.209.92
+
+2. Initial ping test:
+Result: Ping was successful due to an existing enabled Windows inbound rule.
+
+3. Temporary test block:
+Command:
+netsh advfirewall firewall add rule name="tops_temp_block_helper_ping" dir=in action=block protocol="icmpv4:8,any" remoteip=10.133.209.78
+
+Result: 3 packets transmitted, 0 received, 100% packet loss.
+
+4. Disabled temporary test rule:
+Command:
+netsh advfirewall firewall set rule name="tops_temp_block_helper_ping" new enable=no
+
+5. Created inbound allow rule:
+Command:
+netsh advfirewall firewall add rule name="tops_allow_ping_in" dir=in action=allow protocol="icmpv4:8,any" remoteip=10.133.209.78
+
+6. Final ping test:
+Destination: 10.133.209.92
+Result: 3 packets transmitted, 3 received, 0% packet loss.
+
+
+Practical 4:Firewall Policy Backup and Rule Verification
+
+1. Verification of tops_block_ping_out
+
+Command:
+netsh advfirewall firewall show rule name="tops_block_ping_out" verbose
+
+Output:
+Rule Name:                            tops_block_ping_out
+----------------------------------------------------------------------
+Enabled:                              No
+Direction:                            Out
+Profiles:                             Domain,Private,Public
+Grouping:
+LocalIP:                              Any
+RemoteIP:                             Any
+Protocol:                             ICMPv4
+                                      Type    Code
+                                      8       Any
+Edge traversal:                       No
+InterfaceTypes:                       Any
+Security:                             NotRequired
+Rule source:                          Local Setting
+Action:                               Block
+
+Rule Name:                            tops_block_ping_out
+----------------------------------------------------------------------
+Enabled:                              No
+Direction:                            Out
+Profiles:                             Domain,Private,Public
+Grouping:
+LocalIP:                              Any
+RemoteIP:                             Any
+Protocol:                             ICMPv4
+                                      Type    Code
+                                      8       Any
+Edge traversal:                       No
+InterfaceTypes:                       Any
+Security:                             NotRequired
+Rule source:                          Local Setting
+Action:                               Block
+Ok.
+
+
+2. Verification of tops_block_nslookup_out
+
+Command:
+netsh advfirewall firewall show rule name="tops_block_nslookup_out" verbose
+
+Output:
+Rule Name:                            tops_block_nslookup_out
+----------------------------------------------------------------------
+Enabled:                              Yes
+Direction:                            Out
+Profiles:                             Domain,Private,Public
+Grouping:
+LocalIP:                              Any
+RemoteIP:                             Any
+Protocol:                             Any
+Edge traversal:                       No
+Program:                              C:\Windows\System32\nslookup.exe
+InterfaceTypes:                       Any
+Security:                             NotRequired
+Rule source:                          Local Setting
+Action:                               Block
+Ok.
+
+
+3. Verification of tops_allow_ping_in
+
+Command:
+netsh advfirewall firewall show rule name="tops_allow_ping_in" verbose
+
+Output:
+Rule Name:                            tops_allow_ping_in
+----------------------------------------------------------------------
+Enabled:                              Yes
+Direction:                            In
+Profiles:                             Domain,Private,Public
+Grouping:
+LocalIP:                              Any
+RemoteIP:                             10.133.209.78/32
+Protocol:                             ICMPv4
+                                      Type    Code
+                                      8       Any
+Edge traversal:                       No
+InterfaceTypes:                       Any
+Security:                             NotRequired
+Rule source:                          Local Setting
+Action:                               Allow
+Ok.
+
+
+4. Export Firewall Policy Backup
+
+Command: netsh advfirewall export "C:\ca_firewall_backup.wfw"
+
+Output: Ok.
+
+Backup File Location: C:\ca_firewall_backup.wfw
+
+
+5. Verify Firewall Backup File
+
+Command:dir C:\ca_firewall_backup.wfw
+
+Output:
+Directory of C:\
+
+23-12-2026  22:23           540,672 ca_firewall_backup.wfw
+               1 File(s)        540,672 bytes
+
+
+6. Delete Custom Firewall Rules
+
+**Delete Outbound Ping Rule**
+
+Command: netsh advfirewall firewall delete rule name="tops_block_ping_out"
+
+Output:  Deleted successfully.
+
+**Delete nslookup Rule**
+
+Command: netsh advfirewall firewall delete rule name="tops_block_nslookup_out"
+
+Output:  Deleted successfully.
+
+**Delete Inbound Ping Rule**
+
+Command: netsh advfirewall firewall delete rule name="tops_allow_ping_in"
+
+Output: Deleted successfully.
+
+**Delete Temporary Test Rule**
+
+Command: netsh advfirewall firewall delete rule name="tops_temp_block_helper_ping"
+
+Output:  Deleted successfully.
+
+
+7. Final Ping Test After Deleting Rules
+
+Command: ping 10.133.209.173
+
+Result: Ping successful after deleting custom firewall rules.
+
+Actual Output: 
+Pinging 10.133.209.173 with 32 bytes of data:
+Reply from 10.133.209.173: bytes=32 time=4ms TTL=64
+Reply from 10.133.209.173: bytes=32 time=6ms TTL=64
+Reply from 10.133.209.173: bytes=32 time=14ms TTL=64
+Reply from 10.133.209.173: bytes=32 time=3ms TTL=64
+
+Ping statistics for 10.133.209.173:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 14ms, Average = 6ms
+
+
+8. Final DNS Lookup Test After Deleting Rules
+
+Command: nslookup example.com
+
+Result: DNS lookup successful and IP addresses returned.
+
+Actual Output:
+Server:  UnKnown
+Address:  10.133.209.173
+
+Non-authoritative answer:
+Name:    example.com
+Addresses:  2606:4700:8ca5:72db:f2d7:518:ef6b:ff98
+          172.66.147.243
+          104.20.23.154
+
+9. Final Firewall Status
+
+Command: netsh advfirewall show allprofiles
+
+Output: 
+Domain Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+Private Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+Public Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+Result: Windows Firewall profiles remained ON.
+
+
+Conclusion
+
+Successfully performed Windows Defender Firewall practicals using netsh commands. Created outbound and inbound firewall rules, blocked ICMPv4 ping requests, blocked the nslookup program, allowed a trusted helper device to ping the laptop, exported the firewall policy backup and deleted all custom firewall rules after testing.
+
+All firewall profiles remained enabled throughout the practical.
+
+

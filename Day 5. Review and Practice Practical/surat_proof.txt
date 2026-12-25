@@ -1,0 +1,133 @@
+SURAT SILK HOUSE - NETWORK CONFIGURATION PROOF
+
+1. SUBNETTING TABLE
+
+Original Network: 192.168.80.0/24
+
+Subnet Mask: 255.255.255.192
+
+Number of Subnets: 4
+
+
+Network	Network Address	Usable IP Range	Gateway	Broadcast
+BILLING	192.168.80.0/26	192.168.80.1 – 192.168.80.62	192.168.80.62	192.168.80.63
+STAFF	192.168.80.64/26	192.168.80.65 – 192.168.80.126	192.168.80.126	192.168.80.127
+WAREHOUSE	192.168.80.128/26	192.168.80.129 – 192.168.80.190	192.168.80.190	192.168.80.191
+SPARE	192.168.80.192/26	192.168.80.193 – 192.168.80.254	Not Assigned	192.168.80.255
+
+
+->Router-to-Router Link
+
+Network: 192.168.80.192/30
+
+R-SHOW Gi0/1: 192.168.80.193
+
+R-WARE Gi0/1: 192.168.80.194
+
+Subnet Mask: 255.255.255.252
+
+
+2. ROUTER ROUTING TABLES
+
+->R-SHOW ROUTING TABLE
+C 192.168.80.0/26
+C 192.168.80.192/30
+S 192.168.80.128/26 [1/0] via 192.168.80.194
+
+->R-WARE ROUTING TABLE
+C 192.168.80.128/26
+C 192.168.80.192/30
+S 192.168.80.0/26 [1/0] via 192.168.80.193
+
+
+3. CONFIGURATION STEPS
+
+A. SW-SHOW VLAN Configuration
+
+enable
+configure terminal
+vlan 10
+name BILLING
+exit
+vlan 20
+name STAFF
+exit
+interface range fastEthernet 0/1-2
+switchport mode access
+switchport access vlan 10
+exit
+interface fastEthernet 0/24
+switchport mode access
+switchport access vlan 10
+exit
+interface fastEthernet 0/3
+switchport mode access
+switchport access vlan 20
+exit
+end
+
+B. R-SHOW Configuration
+
+enable
+configure terminal
+hostname R-SHOW
+interface gigabitEthernet 0/0
+ip address 192.168.80.62 255.255.255.192
+no shutdown
+exit
+interface gigabitEthernet 0/1
+ip address 192.168.80.193 255.255.255.252
+no shutdown
+exit
+ip route 192.168.80.128 255.255.255.192 192.168.80.194
+end
+
+C. R-WARE Configuration
+
+enable
+configure terminal
+hostname R-WARE
+interface gigabitEthernet 0/0
+ip address 192.168.80.190 255.255.255.192
+no shutdown
+exit
+interface gigabitEthernet 0/1
+ip address 192.168.80.194 255.255.255.252
+no shutdown
+exit
+ip route 192.168.80.0 255.255.255.192 192.168.80.193
+end
+
+
+D. SW-WARE Configuration
+
+No additional VLAN configuration was required. Default VLAN 1 was retained.
+
+
+4. CONNECTIVITY TEST RESULTS
+
+Test 1: BILL-PC1 to WARE-PC1
+Command: ping 192.168.80.129
+Result: Successful. Replies received from 192.168.80.129.
+
+Test 2: Traceroute from BILL-PC1 to WARE-PC1
+Command: tracert 192.168.80.129
+Result: Successful.
+
+Router hops observed:
+1. 192.168.80.62
+2. 192.168.80.194
+
+Destination: 192.168.80.129
+
+Test 3: STAFF-PC1 to BILL-PC1
+Command: ping 192.168.80.1
+Result: Failed. Request timed out.
+
+Test 4: STAFF-PC1 to WARE-PC1
+Command: ping 192.168.80.129
+Result: Failed. Request timed out.
+
+Conclusion
+
+The network configuration was completed successfully. Static routing between the showroom and warehouse was verified. VLAN isolation was also tested successfully.
