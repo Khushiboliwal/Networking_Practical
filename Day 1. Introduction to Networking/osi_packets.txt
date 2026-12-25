@@ -1,0 +1,41 @@
+Packet 1 ARP:
+Frame 1717: Packet, 42 bytes on wire (336 bits), 42 bytes captured (336 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: de:ea:20:94:64:6f (de:ea:20:94:64:6f)
+    Destination: de:ea:20:94:64:6f (de:ea:20:94:64:6f)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: ARP (0x0806)
+    [Stream index: 0]
+Address Resolution Protocol (reply)
+
+Packet 2 ICMP:
+Frame 6914: Packet, 74 bytes on wire (592 bits), 74 bytes captured (592 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: de:ea:20:94:64:6f (de:ea:20:94:64:6f), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+    Destination: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: de:ea:20:94:64:6f (de:ea:20:94:64:6f)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 0]
+Internet Protocol Version 4, Src: 10.182.177.35, Dst: 10.182.177.92
+Internet Control Message Protocol
+
+Packet 3 DNS:
+Frame 5808: Packet, 98 bytes on wire (784 bits), 98 bytes captured (784 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: de:ea:20:94:64:6f (de:ea:20:94:64:6f)
+    Destination: de:ea:20:94:64:6f (de:ea:20:94:64:6f)
+        .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv6 (0x86dd)
+    [Stream index: 0]
+Internet Protocol Version 6, Src: 2409:40c1:4f:d596:802e:4b40:7317:9026, Dst: 2409:40c1:4f:d596::3b
+User Datagram Protocol, Src Port: 51311, Dst Port: 53
+Domain Name System (query)

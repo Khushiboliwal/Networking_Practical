@@ -1,0 +1,23 @@
+OSI LAB PROOF
+
+1. Command Executed:
+
+ping -n 2 10.182.177.50
+
+2. Ping Output:
+
+Pinging 10.182.177.50 with 32 bytes of data:
+Reply from 10.182.177.92: Destination host unreachable.
+Reply from 10.182.177.92: Destination host unreachable.
+
+Ping statistics for 10.182.177.50:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss)
+
+3. Number of ARP Request Packets:
+
+4
+
+4. Observation:
+
+The destination IP address was unreachable. My laptop sent 4 ARP Request packets to resolve the destination MAC address but did not receive an ARP Reply. Therefore, Layer 2 address resolution failed and the destination host could not be reached.
+
