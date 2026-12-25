@@ -1,0 +1,145 @@
+NETWORK CONNECTIVITY & DNS TEST REPORT
+
+Practical: LAN Layer-by-Layer Testing
+
+Device Information
+- Laptop IP Address: 10.133.209.92
+- Default Gateway: 10.133.209.173
+- DNS Server: 10.133.209.173
+- Domain Tested: example.com
+
+
+TASK 1: Layer-by-Layer Ping Test
+
+1. Loopback Test
+
+Command: ping -n 4 127.0.0.1
+
+Result: Successful.
+
+2. Own IP Address Test
+
+Command: ping -n 4 10.133.209.92
+
+Result: Successful.
+
+3. Default Gateway Test
+
+Command: ping -n 4 10.133.209.173
+
+Result: Successful.
+
+4. Domain Connectivity Test
+
+Command: ping -n 4 example.com
+
+Result: Successful.
+
+All four ping tests were successful.
+
+
+TASK 2: Round-Trip Performance Test
+
+1. Gateway Performance
+
+Command: ping -n 30 10.133.209.173
+
+Results:
+- Packet Loss: 0%
+- Minimum: 6 ms
+- Maximum: 23 ms
+- Average: 15 ms
+
+2. example.com Performance
+
+Command: ping -n 30 example.com
+
+Results:
+- Packet Loss: 0%
+- Minimum: 64 ms
+- Maximum: 253 ms
+- Average: 172 ms
+
+
+TASK 3: Traceroute Testing
+
+Default Gateway: 10.133.209.173
+
+1. Traceroute to example.com
+
+Command: tracert -d example.com
+
+Observation:
+- Hops 1 to 9 showed Request Timed Out.
+- Hop 10 returned a response.
+
+Complete Command Output:
+Tracing route to example.com [2606:4700:8d75:72db:f2d7:da0:ef6b:ff98]
+over a maximum of 30 hops:
+
+  1     *        *        *     Request timed out.
+  2     *        *        *     Request timed out.
+  3     *        *        *     Request timed out.
+  4     *        *        *     Request timed out.
+  5     *        *        *     Request timed out.
+  6     *        *        *     Request timed out.
+  7     *        *        *     Request timed out.
+  8     *        *        *     Request timed out.
+  9     *        *        *     Request timed out.
+ 10   139 ms   203 ms   202 ms  2606:4700:8d75:72db:f2d7:da0:ef6b:ff98
+
+Trace complete.
+
+2. Traceroute to Default Gateway
+
+Command: tracert -d 10.133.209.173
+
+Observation:
+- Gateway responded at Hop 1.
+
+Complete Command Output:
+Tracing route to 10.133.209.173 over a maximum of 30 hops
+
+  1    20 ms     3 ms   155 ms  10.133.209.173
+
+Trace complete.
+
+
+TASK 4: DNS Record Lookup
+
+DNS Server Used: 10.133.209.173
+
+1. A Record Lookup
+
+Command: nslookup -type=A example.com
+
+Result:
+- Domain: example.com
+- IPv4 Address: 172.66.147.243
+
+2. AAAA Record Lookup
+
+Command: nslookup -type=AAAA example.com
+
+Result:
+- Domain: example.com
+- IPv6 Address: 2606:4700:8d75:72db:f2c5:cbb:ef6b:ff98
+
+3. NS Record Lookup
+
+Command: nslookup -type=NS example.com
+
+Complete Command Output:
+Server:  UnKnown
+Address:  10.133.209.173
+
+Non-authoritative answer:
+example.com     nameserver = elliott.ns.cloudflare.com
+example.com     nameserver = hera.ns.cloudflare.com
+
+
+CONCLUSION
+
+All four basic connectivity tests were successful. Both performance tests showed 0% packet loss. The default gateway responded successfully to traceroute, and DNS successfully resolved the A and AAAA records of example.com.
+
+The LAN connectivity and DNS resolution tests were successful.

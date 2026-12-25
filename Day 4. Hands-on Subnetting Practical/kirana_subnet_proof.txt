@@ -1,0 +1,70 @@
+# Sai Kirana Mart – Subnetting Practical Proof
+
+## 1. Network Details
+
+- Network: 192.168.50.0/24
+- Number of Subnets: 4
+- Subnet Prefix: /26
+- Subnet Mask: 255.255.255.192
+- Block Size: 64
+- Switch: SW-KIRANA (2960)
+- Total PCs: 8
+- Router: Not Added
+
+## 2. Subnet Addressing Table
+
+| Site | Network Address | Subnet Mask | First Host | Last Host | Broadcast |
+|---|---|---|---|---|---|
+| Head Office | 192.168.50.0 | 255.255.255.192 | 192.168.50.1 | 192.168.50.62 | 192.168.50.63 |
+| Branch 1 | 192.168.50.64 | 255.255.255.192 | 192.168.50.65 | 192.168.50.126 | 192.168.50.127 |
+| Branch 2 | 192.168.50.128 | 255.255.255.192 | 192.168.50.129 | 192.168.50.190 | 192.168.50.191 |
+| Branch 3 | 192.168.50.192 | 255.255.255.192 | 192.168.50.193 | 192.168.50.254 | 192.168.50.255 |
+
+## 3. PC IP Configuration
+
+| PC Name | IP Address | Subnet Mask | Gateway |
+|---|---|---|---|
+| HO-PC1 | 192.168.50.1 | 255.255.255.192 | Blank |
+| HO-PC2 | 192.168.50.62 | 255.255.255.192 | Blank |
+| B1-PC1 | 192.168.50.65 | 255.255.255.192 | Blank |
+| B1-PC2 | 192.168.50.126 | 255.255.255.192 | Blank |
+| B2-PC1 | 192.168.50.129 | 255.255.255.192 | Blank |
+| B2-PC2 | 192.168.50.190 | 255.255.255.192 | Blank |
+| B3-PC1 | 192.168.50.193 | 255.255.255.192 | Blank |
+| B3-PC2 | 192.168.50.254 | 255.255.255.192 | Blank |
+
+## 4. Same-Subnet Connectivity Tests
+
+The following ping tests were performed:
+
+1. HO-PC1 → 192.168.50.62 — Successful
+2. B1-PC1 → 192.168.50.126 — Successful
+3. B2-PC1 → 192.168.50.190 — Successful
+4. B3-PC1 → 192.168.50.254 — Successful
+
+Result: All four same-subnet connectivity tests were successful.
+
+## 5. Different-Subnet Connectivity Tests
+
+The following ping tests were performed from HO-PC1:
+
+1. HO-PC1 → 192.168.50.65 — Request timed out.
+2. HO-PC1 → 192.168.50.129 — Request timed out.
+3. HO-PC1 → 192.168.50.193 — Request timed out.
+
+Result: All three different-subnet connectivity tests failed as expected.
+
+## 6. Final Result
+
+The 192.168.50.0/24 network was successfully divided into four equal /26 subnets for Sai Kirana Mart.
+
+All PCs were configured with the correct IP addresses and subnet masks. Same-subnet communication was successful, while communication between different subnets failed because no router or default gateway was configured.
+
+The switch was kept at its default configuration.
+
+## 7. Submitted Files
+
+1. kirana_subnets.pkt
+2. kirana_subnet_proof.txt
+
+Overall Status: COMPLETED
