@@ -1,0 +1,112 @@
+Practical 2: FTP File Transfer and Permission Testing
+
+Objective:
+To configure FTP services, transfer files between PCs and the FTP server, and verify user-based access permissions in the Ahmedabad CA Associates Network.
+
+PARTNER-PC: FTP File Upload
+
+Step 1: Connect to FTP Server
+
+Command:
+ftp 192.168.80.10
+
+Username: partner1
+Password: Tops@Lab123
+
+Output:
+Connected to 192.168.80.10
+230- Logged in
+
+Step 2: Create a File
+
+A text file named gst_summary.txt was created using the Text Editor on PARTNER-PC.
+
+Step 3: Upload File to FTP Server
+
+Command:
+put gst_summary.txt
+
+Output:
+Writing file gst_summary.txt to 192.168.80.10:
+File transfer in progress...
+[Transfer complete - 137 bytes]
+
+Step 4: Verify Uploaded File
+
+Command:
+dir
+
+Output:
+gst_summary.txt
+
+Observation:
+The gst_summary.txt file was successfully uploaded and displayed in the FTP server directory.
+
+Step 5: Close FTP Session
+
+Command:
+quit
+
+Output:
+221- Service closing control connection.
+
+Result: The partner1 user successfully uploaded the file to the FTP server.
+
+
+
+ARTICLE-PC: FTP File Download
+
+Step 1: Connect to FTP Server
+
+Command:
+ftp 192.168.80.10
+
+Username: article1
+Password: Tops@Lab123
+
+Output:
+Connected to 192.168.80.10
+230- Logged in
+
+Step 2: Download File from FTP Server
+
+Command:
+get gst_summary.txt
+
+Output:
+Reading file gst_summary.txt from 192.168.80.10:
+File transfer in progress...
+[Transfer complete - 137 bytes]
+137 bytes copied in 0 secs
+
+Observation:
+The article1 user successfully downloaded gst_summary.txt from the FTP server.
+
+Result: FTP file download was successful with Read permission.
+
+
+
+ARTICLE-PC: FTP Upload Permission Testing
+
+Step 1: Create a New File
+
+A new text file named draft.txt was created on ARTICLE-PC.
+
+Step 2: Attempt File Upload
+
+Command:
+put draft.txt
+
+Output:
+Writing file draft.txt to 192.168.80.10:
+File transfer in progress...
+%Error ftp://192.168.80.10/draft.txt (No such file or directory Or Permission denied)
+550-Requested action not taken. permission denied).
+
+Observation:
+The FTP server refused the upload request because the article1 user does not have Write permission.
+
+Result: The upload was successfully restricted by FTP user permissions.
+
+Conclusion:
+Successfully configured FTP services and verified file upload, download, and user-based access permissions in the Ahmedabad CA Associates Network.

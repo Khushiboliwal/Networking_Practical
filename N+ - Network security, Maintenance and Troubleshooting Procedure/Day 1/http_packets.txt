@@ -1,0 +1,59 @@
+No.     Time           Source                Destination           Protocol Length Info
+    502 27.342397500   2409:40c1:102d:15d:3daf:8662:edbc:887f 2606:4700:8ca5:72db:f243:541:ef6b:ff98 HTTP     149    GET / HTTP/1.1 
+
+Frame 502: Packet, 149 bytes on wire (1192 bits), 149 bytes captured (1192 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 2606:4700:8ca5:72db:f243:541:ef6b:ff98
+Transmission Control Protocol, Src Port: 54135, Dst Port: 80, Seq: 1, Ack: 1, Len: 75
+Hypertext Transfer Protocol
+
+No.     Time           Source                Destination           Protocol Length Info
+    515 27.442990800   2606:4700:8ca5:72db:f243:541:ef6b:ff98 2409:40c1:102d:15d:3daf:8662:edbc:887f HTTP     79     HTTP/1.1 200 OK  (text/html)
+
+Frame 515: Packet, 79 bytes on wire (632 bits), 79 bytes captured (632 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 6, Src: 2606:4700:8ca5:72db:f243:541:ef6b:ff98, Dst: 2409:40c1:102d:15d:3daf:8662:edbc:887f
+Transmission Control Protocol, Src Port: 80, Dst Port: 54135, Seq: 933, Ack: 76, Len: 5
+[2 Reassembled TCP Segments (937 bytes): #514(932), #515(5)]
+Hypertext Transfer Protocol, has 2 chunks (including last chunk)
+Line-based text data: text/html (1 lines)
+
+No.     Time           Source                Destination           Protocol Length Info
+   1073 77.823598100   2409:40c1:102d:15d:3daf:8662:edbc:887f 2600:9000:2578:e000:17:844b:3640:93a1 HTTP     215    GET /SSLcom-TLS-Root-2022-ECC.crl HTTP/1.1 
+
+Frame 1073: Packet, 215 bytes on wire (1720 bits), 215 bytes captured (1720 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 2600:9000:2578:e000:17:844b:3640:93a1
+Transmission Control Protocol, Src Port: 55441, Dst Port: 80, Seq: 1, Ack: 1, Len: 141
+Hypertext Transfer Protocol
+
+No.     Time           Source                Destination           Protocol Length Info
+   1076 77.925791400   2600:9000:2578:e000:17:844b:3640:93a1 2409:40c1:102d:15d:3daf:8662:edbc:887f PKIX-CRL 373    Certificate Revocation List
+
+Frame 1076: Packet, 373 bytes on wire (2984 bits), 373 bytes captured (2984 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 6, Src: 2600:9000:2578:e000:17:844b:3640:93a1, Dst: 2409:40c1:102d:15d:3daf:8662:edbc:887f
+Transmission Control Protocol, Src Port: 80, Dst Port: 55441, Seq: 579, Ack: 142, Len: 299
+[2 Reassembled TCP Segments (877 bytes): #1075(578), #1076(299)]
+Hypertext Transfer Protocol
+Certificate Revocation List
+
+No.     Time           Source                Destination           Protocol Length Info
+   1078 77.937971400   2409:40c1:102d:15d:3daf:8662:edbc:887f 2600:9000:2578:e000:17:844b:3640:93a1 HTTP     211    GET /SSL.com-TLS-T-ECC-R2.crl HTTP/1.1 
+
+Frame 1078: Packet, 211 bytes on wire (1688 bits), 211 bytes captured (1688 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 2600:9000:2578:e000:17:844b:3640:93a1
+Transmission Control Protocol, Src Port: 55441, Dst Port: 80, Seq: 142, Ack: 878, Len: 137
+Hypertext Transfer Protocol
+
+No.     Time           Source                Destination           Protocol Length Info
+   1080 78.027859400   2600:9000:2578:e000:17:844b:3640:93a1 2409:40c1:102d:15d:3daf:8662:edbc:887f PKIX-CRL 376    Certificate Revocation List
+
+Frame 1080: Packet, 376 bytes on wire (3008 bits), 376 bytes captured (3008 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 6, Src: 2600:9000:2578:e000:17:844b:3640:93a1, Dst: 2409:40c1:102d:15d:3daf:8662:edbc:887f
+Transmission Control Protocol, Src Port: 80, Dst Port: 55441, Seq: 1457, Ack: 279, Len: 302
+[2 Reassembled TCP Segments (881 bytes): #1079(579), #1080(302)]
+Hypertext Transfer Protocol
+Certificate Revocation List

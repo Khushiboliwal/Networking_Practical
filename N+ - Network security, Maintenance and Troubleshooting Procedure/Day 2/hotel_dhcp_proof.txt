@@ -1,0 +1,82 @@
+ROYAL PALACE HOTEL
+DHCP CONFIGURATION AND VERIFICATION REPORT
+
+1. Network Details
+- Network: 192.168.60.0/24
+- DHCP Server: 192.168.60.2
+- Default Gateway: 192.168.60.1
+- DNS Server: 192.168.60.2
+- DHCP Pool Name: hotel_pool
+- Initial Maximum Users: 100
+- Task 3 Maximum Users: 4
+- Final Maximum Users: 10
+
+2. DHCP Client Configuration
+
+PC 1: FRONTDESK-PC
+- IPv4 Address: 192.168.60.50
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 192.168.60.1
+- DHCP Server: 192.168.60.2
+- DNS Server: 192.168.60.2
+
+PC 2: MANAGER-PC
+- IPv4 Address: 192.168.60.52
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 192.168.60.1
+- DHCP Server: 192.168.60.2
+- DNS Server: 192.168.60.2
+
+PC 3: GUEST-PC1
+- IPv4 Address: 192.168.60.51
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 192.168.60.1
+- DHCP Server: 192.168.60.2
+- DNS Server: 192.168.60.2
+
+PC 4: GUEST-PC2
+- IPv4 Address: 192.168.60.53
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 192.168.60.1
+- DHCP Server: 192.168.60.2
+- DNS Server: 192.168.60.2
+
+PC 5: GUEST-PC3
+- IPv4 Address: 192.168.60.54
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 192.168.60.1
+- DHCP Server: 192.168.60.2
+- DNS Server: 192.168.60.2
+
+3. DHCP Maximum User Limit Test
+- Maximum DHCP users initially configured: 4
+- First four clients successfully received IP addresses.
+- Fifth client (GUEST-PC3) initially displayed DHCP Request Failed.
+- Maximum users increased from 4 to 10.
+- GUEST-PC3 successfully received IP address 192.168.60.54.
+
+Result: DHCP maximum user limit test completed successfully.
+
+4. CCTV-NVR Static Configuration
+- Device Name: CCTV-NVR
+- IP Address: 192.168.60.20
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 192.168.60.1
+- DNS Server: 192.168.60.2
+- Configuration Type: Static
+
+5. Ping Connectivity Test
+
+Source Device: FRONTDESK-PC
+
+Destination Device: CCTV-NVR
+
+Command Executed: ping 192.168.60.20
+
+Result: Successful replies received from 192.168.60.20.
+
+Status: Successful
+
+6. Final Conclusion
+
+The Royal Palace Hotel network was successfully configured using Cisco Packet Tracer. DHCP services were tested, the maximum user limit was verified, five client PCs received valid IP configurations, and connectivity between FRONTDESK-PC and CCTV-NVR was successfully established.

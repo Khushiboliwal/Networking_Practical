@@ -1,0 +1,389 @@
+No.     Time           Source                Destination           Protocol Length Info
+      7 0.003691400    10.133.209.92         10.133.209.173        DNS      92     Standard query 0xd921 HTTPS beacons.gcp.gvt2.com
+
+Frame 7: Packet, 92 bytes on wire (736 bits), 92 bytes captured (736 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 56290, Dst Port: 53, Seq: 3, Ack: 1, Len: 38
+[2 Reassembled TCP Segments (40 bytes): #6(2), #7(38)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     13 0.004577400    10.133.209.92         10.133.209.173        DNS      92     Standard query 0xb933 AAAA beacons.gcp.gvt2.com
+
+Frame 13: Packet, 92 bytes on wire (736 bits), 92 bytes captured (736 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 55419, Dst Port: 53, Seq: 3, Ack: 1, Len: 38
+[2 Reassembled TCP Segments (40 bytes): #12(2), #13(38)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     15 0.004721700    10.133.209.92         10.133.209.173        DNS      92     Standard query 0xbe95 A beacons.gcp.gvt2.com
+
+Frame 15: Packet, 92 bytes on wire (736 bits), 92 bytes captured (736 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 51192, Dst Port: 53, Seq: 3, Ack: 1, Len: 38
+[2 Reassembled TCP Segments (40 bytes): #14(2), #15(38)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     28 0.201921600    10.133.209.173        10.133.209.92         DNS      180    Standard query response 0xd921 HTTPS beacons.gcp.gvt2.com CNAME beacons-handoff.gcp.gvt2.com SOA ns1.google.com
+
+Frame 28: Packet, 180 bytes on wire (1440 bits), 180 bytes captured (1440 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 56290, Seq: 2, Ack: 41, Len: 126
+[2 Reassembled TCP Segments (127 bytes): #22(1), #28(126)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     29 0.201923100    10.133.209.173        10.133.209.92         DNS      151    Standard query response 0xb933 AAAA beacons.gcp.gvt2.com CNAME beacons-handoff.gcp.gvt2.com AAAA 2404:6800:4000:100e::5e
+
+Frame 29: Packet, 151 bytes on wire (1208 bits), 151 bytes captured (1208 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 55419, Seq: 2, Ack: 41, Len: 97
+[2 Reassembled TCP Segments (98 bytes): #23(1), #29(97)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     30 0.202047300    10.133.209.173        10.133.209.92         DNS      139    Standard query response 0xbe95 A beacons.gcp.gvt2.com CNAME beacons-handoff.gcp.gvt2.com A 192.178.193.94
+
+Frame 30: Packet, 139 bytes on wire (1112 bits), 139 bytes captured (1112 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 51192, Seq: 2, Ack: 41, Len: 85
+[2 Reassembled TCP Segments (86 bytes): #24(1), #30(85)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     50 1.977584100    10.133.209.92         10.133.209.173        DNS      97     Standard query 0x1bd9 HTTPS careercenter.tops-int.com
+
+Frame 50: Packet, 97 bytes on wire (776 bits), 97 bytes captured (776 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 63893, Dst Port: 53, Seq: 3, Ack: 1, Len: 43
+[2 Reassembled TCP Segments (45 bytes): #49(2), #50(43)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     52 1.977680600    10.133.209.92         10.133.209.173        DNS      97     Standard query 0x6b06 A careercenter.tops-int.com
+
+Frame 52: Packet, 97 bytes on wire (776 bits), 97 bytes captured (776 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 64580, Dst Port: 53, Seq: 3, Ack: 1, Len: 43
+[2 Reassembled TCP Segments (45 bytes): #51(2), #52(43)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     54 1.977761500    10.133.209.92         10.133.209.173        DNS      97     Standard query 0xeaf6 AAAA careercenter.tops-int.com
+
+Frame 54: Packet, 97 bytes on wire (776 bits), 97 bytes captured (776 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 54473, Dst Port: 53, Seq: 3, Ack: 1, Len: 43
+[2 Reassembled TCP Segments (45 bytes): #53(2), #54(43)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     67 2.107599200    10.133.209.173        10.133.209.92         DNS      182    Standard query response 0x1bd9 HTTPS careercenter.tops-int.com SOA ns-1965.awsdns-53.co.uk
+
+Frame 67: Packet, 182 bytes on wire (1456 bits), 182 bytes captured (1456 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 63893, Seq: 2, Ack: 46, Len: 128
+[2 Reassembled TCP Segments (129 bytes): #61(1), #67(128)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     69 2.107986400    10.133.209.173        10.133.209.92         DNS      114    Standard query response 0x6b06 A careercenter.tops-int.com A 3.110.26.57
+
+Frame 69: Packet, 114 bytes on wire (912 bits), 114 bytes captured (912 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 64580, Seq: 2, Ack: 46, Len: 60
+[2 Reassembled TCP Segments (61 bytes): #62(1), #69(60)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     71 2.108271100    10.133.209.173        10.133.209.92         DNS      126    Standard query response 0xeaf6 AAAA careercenter.tops-int.com AAAA 64:ff9b::36e:1a39
+
+Frame 71: Packet, 126 bytes on wire (1008 bits), 126 bytes captured (1008 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 54473, Seq: 2, Ack: 46, Len: 72
+[2 Reassembled TCP Segments (73 bytes): #63(1), #71(72)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     79 31.007932800   10.133.209.92         10.133.209.173        DNS      80     Standard query 0xa7d9 A cloud.bluestacks.com
+
+Frame 79: Packet, 80 bytes on wire (640 bits), 80 bytes captured (640 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+User Datagram Protocol, Src Port: 54272, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     80 31.008280600   10.133.209.92         10.133.209.173        DNS      80     Standard query 0x200c AAAA cloud.bluestacks.com
+
+Frame 80: Packet, 80 bytes on wire (640 bits), 80 bytes captured (640 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+User Datagram Protocol, Src Port: 56212, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     81 31.227495500   10.133.209.173        10.133.209.92         DNS      96     Standard query response 0xa7d9 A cloud.bluestacks.com A 34.160.86.181
+
+Frame 81: Packet, 96 bytes on wire (768 bits), 96 bytes captured (768 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+User Datagram Protocol, Src Port: 53, Dst Port: 54272
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     82 31.230765800   10.133.209.173        10.133.209.92         DNS      108    Standard query response 0x200c AAAA cloud.bluestacks.com AAAA 64:ff9b::22a0:56b5
+
+Frame 82: Packet, 108 bytes on wire (864 bits), 108 bytes captured (864 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+User Datagram Protocol, Src Port: 53, Dst Port: 56212
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+     89 43.040479600   10.133.209.92         10.133.209.173        DNS      83     Standard query 0xc911 HTTPS chatgpt.com
+
+Frame 89: Packet, 83 bytes on wire (664 bits), 83 bytes captured (664 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 55252, Dst Port: 53, Seq: 3, Ack: 1, Len: 29
+[2 Reassembled TCP Segments (31 bytes): #88(2), #89(29)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     93 43.041357500   10.133.209.92         10.133.209.173        DNS      83     Standard query 0xfac7 AAAA chatgpt.com
+
+Frame 93: Packet, 83 bytes on wire (664 bits), 83 bytes captured (664 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 52637, Dst Port: 53, Seq: 3, Ack: 1, Len: 29
+[2 Reassembled TCP Segments (31 bytes): #92(2), #93(29)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+     97 43.044811100   10.133.209.92         10.133.209.173        DNS      83     Standard query 0x08f8 A chatgpt.com
+
+Frame 97: Packet, 83 bytes on wire (664 bits), 83 bytes captured (664 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 52943, Dst Port: 53, Seq: 3, Ack: 1, Len: 29
+[2 Reassembled TCP Segments (31 bytes): #96(2), #97(29)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    110 43.250617900   10.133.209.173        10.133.209.92         DNS      112    Standard query response 0xfac7 AAAA chatgpt.com AAAA 2606:4700:8d72:7cbc:c2ca:543:5ff2:75c4
+
+Frame 110: Packet, 112 bytes on wire (896 bits), 112 bytes captured (896 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 52637, Seq: 2, Ack: 32, Len: 58
+[2 Reassembled TCP Segments (59 bytes): #104(1), #110(58)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    111 43.251009400   10.133.209.173        10.133.209.92         DNS      126    Standard query response 0xc911 HTTPS chatgpt.com HTTPS
+
+Frame 111: Packet, 126 bytes on wire (1008 bits), 126 bytes captured (1008 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 55252, Seq: 2, Ack: 32, Len: 72
+[2 Reassembled TCP Segments (73 bytes): #105(1), #111(72)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    112 43.251011000   10.133.209.173        10.133.209.92         DNS      116    Standard query response 0x08f8 A chatgpt.com A 172.64.155.209 A 104.18.32.47
+
+Frame 112: Packet, 116 bytes on wire (928 bits), 116 bytes captured (928 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 52943, Seq: 2, Ack: 32, Len: 62
+[2 Reassembled TCP Segments (63 bytes): #106(1), #112(62)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    122 44.178342900   10.133.209.92         10.133.209.173        DNS      87     Standard query 0x0001 PTR 173.209.133.10.in-addr.arpa
+
+Frame 122: Packet, 87 bytes on wire (696 bits), 87 bytes captured (696 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+User Datagram Protocol, Src Port: 60352, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    123 44.336576100   10.133.209.173        10.133.209.92         DNS      146    Standard query response 0x0001 No such name PTR 173.209.133.10.in-addr.arpa SOA localhost
+
+Frame 123: Packet, 146 bytes on wire (1168 bits), 146 bytes captured (1168 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+User Datagram Protocol, Src Port: 53, Dst Port: 60352
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    124 44.339789500   10.133.209.92         10.133.209.173        DNS      71     Standard query 0x0002 A example.com
+
+Frame 124: Packet, 71 bytes on wire (568 bits), 71 bytes captured (568 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+User Datagram Protocol, Src Port: 60353, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    125 44.440972300   10.133.209.173        10.133.209.92         DNS      103    Standard query response 0x0002 A example.com A 104.20.23.154 A 172.66.147.243
+
+Frame 125: Packet, 103 bytes on wire (824 bits), 103 bytes captured (824 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+User Datagram Protocol, Src Port: 53, Dst Port: 60353
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    126 44.449382000   10.133.209.92         10.133.209.173        DNS      71     Standard query 0x0003 AAAA example.com
+
+Frame 126: Packet, 71 bytes on wire (568 bits), 71 bytes captured (568 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+User Datagram Protocol, Src Port: 60354, Dst Port: 53
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    127 44.542684600   10.133.209.173        10.133.209.92         DNS      99     Standard query response 0x0003 AAAA example.com AAAA 2606:4700:8d75:72db:f29e:53f:ef6b:ff98
+
+Frame 127: Packet, 99 bytes on wire (792 bits), 99 bytes captured (792 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+User Datagram Protocol, Src Port: 53, Dst Port: 60354
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    136 62.840293000   10.133.209.92         10.133.209.173        DNS      89     Standard query 0x767a HTTPS images.openai.com
+
+Frame 136: Packet, 89 bytes on wire (712 bits), 89 bytes captured (712 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 56297, Dst Port: 53, Seq: 3, Ack: 1, Len: 35
+[2 Reassembled TCP Segments (37 bytes): #135(2), #136(35)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    138 62.840385900   10.133.209.92         10.133.209.173        DNS      89     Standard query 0x5062 AAAA images.openai.com
+
+Frame 138: Packet, 89 bytes on wire (712 bits), 89 bytes captured (712 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 60833, Dst Port: 53, Seq: 3, Ack: 1, Len: 35
+[2 Reassembled TCP Segments (37 bytes): #137(2), #138(35)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    142 62.840861500   10.133.209.92         10.133.209.173        DNS      89     Standard query 0x091f A images.openai.com
+
+Frame 142: Packet, 89 bytes on wire (712 bits), 89 bytes captured (712 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 51463, Dst Port: 53, Seq: 3, Ack: 1, Len: 35
+[2 Reassembled TCP Segments (37 bytes): #141(2), #142(35)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    162 62.980382800   10.133.209.92         10.133.209.173        DNS      97     Standard query 0x8586 HTTPS careercenter.tops-int.com
+
+Frame 162: Packet, 97 bytes on wire (776 bits), 97 bytes captured (776 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 56188, Dst Port: 53, Seq: 3, Ack: 1, Len: 43
+[2 Reassembled TCP Segments (45 bytes): #159(2), #162(43)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    164 62.980986100   10.133.209.92         10.133.209.173        DNS      97     Standard query 0x3fa7 A careercenter.tops-int.com
+
+Frame 164: Packet, 97 bytes on wire (776 bits), 97 bytes captured (776 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 51243, Dst Port: 53, Seq: 3, Ack: 1, Len: 43
+[2 Reassembled TCP Segments (45 bytes): #163(2), #164(43)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    166 62.981487800   10.133.209.92         10.133.209.173        DNS      97     Standard query 0xda15 AAAA careercenter.tops-int.com
+
+Frame 166: Packet, 97 bytes on wire (776 bits), 97 bytes captured (776 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 10.133.209.173
+Transmission Control Protocol, Src Port: 53182, Dst Port: 53, Seq: 3, Ack: 1, Len: 43
+[2 Reassembled TCP Segments (45 bytes): #165(2), #166(43)]
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    176 63.032239300   10.133.209.173        10.133.209.92         DNS      118    Standard query response 0x5062 AAAA images.openai.com AAAA 2606:4700:8ca2:68e1:fea5:541:cc0:423b
+
+Frame 176: Packet, 118 bytes on wire (944 bits), 118 bytes captured (944 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 60833, Seq: 2, Ack: 38, Len: 64
+[2 Reassembled TCP Segments (65 bytes): #150(1), #176(64)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    177 63.032241000   10.133.209.173        10.133.209.92         DNS      135    Standard query response 0x767a HTTPS images.openai.com HTTPS
+
+Frame 177: Packet, 135 bytes on wire (1080 bits), 135 bytes captured (1080 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 56297, Seq: 2, Ack: 38, Len: 81
+[2 Reassembled TCP Segments (82 bytes): #151(1), #177(81)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    178 63.032241700   10.133.209.173        10.133.209.92         DNS      122    Standard query response 0x091f A images.openai.com A 104.18.35.200 A 172.64.152.56
+
+Frame 178: Packet, 122 bytes on wire (976 bits), 122 bytes captured (976 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 51463, Seq: 2, Ack: 38, Len: 68
+[2 Reassembled TCP Segments (69 bytes): #152(1), #178(68)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    192 63.096821800   10.133.209.173        10.133.209.92         DNS      182    Standard query response 0x8586 HTTPS careercenter.tops-int.com SOA ns-1965.awsdns-53.co.uk
+
+Frame 192: Packet, 182 bytes on wire (1456 bits), 182 bytes captured (1456 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 56188, Seq: 2, Ack: 46, Len: 128
+[2 Reassembled TCP Segments (129 bytes): #188(1), #192(128)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    198 63.105574400   10.133.209.173        10.133.209.92         DNS      126    Standard query response 0xda15 AAAA careercenter.tops-int.com AAAA 64:ff9b::36e:1a39
+
+Frame 198: Packet, 126 bytes on wire (1008 bits), 126 bytes captured (1008 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 53182, Seq: 2, Ack: 46, Len: 72
+[2 Reassembled TCP Segments (73 bytes): #189(1), #198(72)]
+Domain Name System (response)
+
+No.     Time           Source                Destination           Protocol Length Info
+    199 63.105577200   10.133.209.173        10.133.209.92         DNS      114    Standard query response 0x3fa7 A careercenter.tops-int.com A 3.110.26.57
+
+Frame 199: Packet, 114 bytes on wire (912 bits), 114 bytes captured (912 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49), Dst: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91)
+Internet Protocol Version 4, Src: 10.133.209.173, Dst: 10.133.209.92
+Transmission Control Protocol, Src Port: 53, Dst Port: 51243, Seq: 2, Ack: 46, Len: 60
+[2 Reassembled TCP Segments (61 bytes): #190(1), #199(60)]
+Domain Name System (response)

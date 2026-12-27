@@ -1,0 +1,94 @@
+No.     Time           Source                Destination           Protocol Length Info
+    315 13.446931800   2409:40c1:102d:15d:3daf:8662:edbc:887f 64:ff9b::36e:1a39     TLSv1.3  786    Client Hello (SNI=careercenter.tops-int.com)
+
+Frame 315: Packet, 786 bytes on wire (6288 bits), 786 bytes captured (6288 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 64:ff9b::36e:1a39
+Transmission Control Protocol, Src Port: 56467, Dst Port: 443, Seq: 1301, Ack: 1, Len: 712
+[2 Reassembled TCP Segments (2012 bytes): #314(1300), #315(712)]
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   1041 74.611208500   2409:40c1:102d:15d:3daf:8662:edbc:887f 64:ff9b::36e:1a39     TLSv1.3  882    Client Hello (SNI=careercenter.tops-int.com)
+
+Frame 1041: Packet, 882 bytes on wire (7056 bits), 882 bytes captured (7056 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 64:ff9b::36e:1a39
+Transmission Control Protocol, Src Port: 55418, Dst Port: 443, Seq: 1301, Ack: 1, Len: 808
+[2 Reassembled TCP Segments (2108 bytes): #1040(1300), #1041(808)]
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   1062 77.323673600   10.133.209.92         104.20.23.154         TLSv1.3  512    Client Hello (SNI=example.com)
+
+Frame 1062: Packet, 512 bytes on wire (4096 bits), 512 bytes captured (4096 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 4, Src: 10.133.209.92, Dst: 104.20.23.154
+Transmission Control Protocol, Src Port: 55440, Dst Port: 443, Seq: 1, Ack: 1, Len: 458
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   1264 91.300729300   2409:40c1:102d:15d:3daf:8662:edbc:887f 2606:4700:8d72:7cbc:c243:540:5ff2:75c4 TLSv1.3  996    Client Hello (SNI=chatgpt.com)
+
+Frame 1264: Packet, 996 bytes on wire (7968 bits), 996 bytes captured (7968 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 2606:4700:8d72:7cbc:c243:540:5ff2:75c4
+Transmission Control Protocol, Src Port: 61380, Dst Port: 443, Seq: 1301, Ack: 1, Len: 922
+[2 Reassembled TCP Segments (2222 bytes): #1263(1300), #1264(922)]
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   1805 135.577253500  2409:40c1:102d:15d:3daf:8662:edbc:887f 64:ff9b::36e:1a39     TLSv1.3  818    Client Hello (SNI=careercenter.tops-int.com)
+
+Frame 1805: Packet, 818 bytes on wire (6544 bits), 818 bytes captured (6544 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 64:ff9b::36e:1a39
+Transmission Control Protocol, Src Port: 56824, Dst Port: 443, Seq: 1301, Ack: 1, Len: 744
+[3 Reassembled TCP Segments (2044 bytes): #1804(1300), #1806(1300), #1805(744)]
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   2247 182.998720300  2409:40c1:102d:15d:3daf:8662:edbc:887f 64:ff9b::496:df72     TLSv1.3  536    Client Hello (SNI=self.events.data.microsoft.com)
+
+Frame 2247: Packet, 536 bytes on wire (4288 bits), 536 bytes captured (4288 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 64:ff9b::496:df72
+Transmission Control Protocol, Src Port: 56815, Dst Port: 443, Seq: 1, Ack: 1, Len: 462
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   2285 186.070253400  2409:40c1:102d:15d:3daf:8662:edbc:887f 2603:1061:14:82::1    TLSv1.3  534    Client Hello (SNI=g.live.com)
+
+Frame 2285: Packet, 534 bytes on wire (4272 bits), 534 bytes captured (4272 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 2603:1061:14:82::1
+Transmission Control Protocol, Src Port: 56817, Dst Port: 443, Seq: 1, Ack: 1, Len: 460
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   2346 186.680663500  2409:40c1:102d:15d:3daf:8662:edbc:887f 2405:200:1609:1731::312c:8a91 TLSv1.3  540    Client Hello (SNI=oneclient.sfx.ms)
+
+Frame 2346: Packet, 540 bytes on wire (4320 bits), 540 bytes captured (4320 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 2405:200:1609:1731::312c:8a91
+Transmission Control Protocol, Src Port: 51255, Dst Port: 443, Seq: 1, Ack: 1, Len: 466
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   2485 188.010745500  2409:40c1:102d:15d:3daf:8662:edbc:887f 2603:1063:27:2::14    TLSv1.3  520    Client Hello (SNI=ecs.office.com)
+
+Frame 2485: Packet, 520 bytes on wire (4160 bits), 520 bytes captured (4160 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 2603:1063:27:2::14
+Transmission Control Protocol, Src Port: 51256, Dst Port: 443, Seq: 1, Ack: 1, Len: 446
+Transport Layer Security
+
+No.     Time           Source                Destination           Protocol Length Info
+   2752 196.451905700  2409:40c1:102d:15d:3daf:8662:edbc:887f 64:ff9b::36e:1a39     TLSv1.3  818    Client Hello (SNI=careercenter.tops-int.com)
+
+Frame 2752: Packet, 818 bytes on wire (6544 bits), 818 bytes captured (6544 bits) on interface \Device\NPF_{4505B159-B02D-4BB6-857F-73CCF4DBDD31}, id 0
+Ethernet II, Src: AzureWaveTec_6f:53:91 (48:e7:da:6f:53:91), Dst: a6:ad:24:6b:da:49 (a6:ad:24:6b:da:49)
+Internet Protocol Version 6, Src: 2409:40c1:102d:15d:3daf:8662:edbc:887f, Dst: 64:ff9b::36e:1a39
+Transmission Control Protocol, Src Port: 61953, Dst Port: 443, Seq: 1301, Ack: 1, Len: 744
+[2 Reassembled TCP Segments (2044 bytes): #2751(1300), #2752(744)]
+Transport Layer Security

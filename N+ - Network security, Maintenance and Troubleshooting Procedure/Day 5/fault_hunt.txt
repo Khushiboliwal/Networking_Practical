@@ -1,0 +1,105 @@
+Practical: Surat Textile Showroom Network – Hidden Fault Hunt
+Objective
+To identify and troubleshoot hidden DHCP and DNS configuration faults in a small showroom network using Cisco Packet Tracer.
+Devices Used
+•	1 × Cisco 2960 Switch (SW-SURAT)
+•	2 × Server-PT (SRV-SHOP and SRV-STOCK)
+•	3 × PCs (BILLING-PC1, BILLING-PC2 and WAREHOUSE-PC)
+Troubleshooting Process
+1. Initial IP Configuration Check
+Command:
+ipconfig /all
+BILLING-PC2 received:
+IPv4 Address       : 192.168.90.50
+Subnet Mask        : 255.255.255.0
+Default Gateway    : 192.168.90.1
+DHCP Server        : 192.168.90.2
+DNS Server         : 192.168.90.2
+
+2. Network Connectivity Test
+Command:
+ping 192.168.90.3
+Result:
+Pinging 192.168.90.3 with 32 bytes of data:
+Reply from 192.168.90.3: bytes=32 time<1ms TTL=128
+Reply from 192.168.90.3: bytes=32 time=1ms TTL=128
+Reply from 192.168.90.3: bytes=32 time=1ms TTL=128
+Reply from 192.168.90.3: bytes=32 time<1ms TTL=128
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+3. DNS Record Fault Identified
+Command:
+nslookup stock.surat.lab
+Server: 192.168.90.2
+Address: 192.168.90.2
+
+Non-authoritative answer:
+Name: stock.surat.lab
+Address: 192.168.90.30
+
+Observation: The DNS record returned an incorrect IP address.
+
+
+4. DHCP Configuration 
+Command:
+ipconfig /renew
+Fault Identified
+After releasing and renewing the IP configuration, the PC received:
+IP Address       : 192.168.90.50
+Subnet Mask      : 255.255.255.0
+Default Gateway  : 192.168.90.1
+DNS Server       : 192.168.90.20
+
+Observation: The DHCP pool provided an incorrect DNS server address.
+
+5. DNS Request Timeout
+Command:
+nslookup stock.surat.lab
+Server: 192.168.90.20
+Address: 192.168.90.20
+DNS request timed out.
+Timeout was 15000 milliseconds.
+
+Observation: DNS resolution failed because the assigned DNS server was incorrect.
+
+6. DHCP Configuration After Correction
+Command:
+ipconfig /renew
+IP Address       : 192.168.90.50
+Subnet Mask      : 255.255.255.0
+Default Gateway  : 192.168.90.1
+DNS Server       : 192.168.90.2
+
+Result: Correct DHCP configuration received successfully.
+
+7. Final DNS Verification
+Command:
+nslookup stock.surat.lab
+Server: 192.168.90.2
+Address: 192.168.90.2
+
+Non-authoritative answer:
+Name: stock.surat.lab
+Address: 192.168.90.3
+Result: DNS resolution successful.
+
+8. Final Connectivity Verification
+Command:
+ping 192.168.90.3
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+Result: Stock server connectivity verified successfully.
+
+9. Website Access Verification
+
+Device: BILLING-PC2
+
+URL: http://stock.surat.lab
+
+Expected Web Page:
+- Welcome to Royal Threads Surat
+- Stock Management Portal
+- Textile showroom inventory system.
+
+Result: The stock management webpage opened successfully in the browser after correcting the DHCP and DNS faults.
+
+Status: Successful

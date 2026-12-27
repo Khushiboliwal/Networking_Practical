@@ -1,0 +1,126 @@
+Practical: CA Firm FTP and SNMP Configuration
+
+Objective:
+To configure an FTP server and SNMP read-only access in a CA Firm network using Cisco Packet Tracer, and verify file transfer and SNMP communication.
+
+1. Network Configuration
+
+Devices used:
+- 1 Cisco 2960 Switch (SW-CAFIRM)
+- 1 Server-PT (FTP-SRV)
+- 2 PCs (PARTNER-PC and ARTICLE-PC)
+
+IP Address Configuration:
+
+| Device | IP Address |
+| SW-CAFIRM | 192.168.80.2 |
+| FTP-SRV | 192.168.80.10 |
+| PARTNER-PC | 192.168.80.21 |
+| ARTICLE-PC | 192.168.80.22 |
+
+2. FTP Configuration and Verification
+
+- FTP service enabled on FTP-SRV.
+- Default FTP user `cisco` removed.
+- Created `partner1` with Read, Write, Delete, Rename and List permissions.
+- Created `article1` with Read and List permissions.
+
+### PARTNER-PC – File Upload
+
+- Connected to FTP server using `partner1`.
+- Uploaded `gst_summary.txt` successfully using the `put` command.
+- Verified the uploaded file using the `dir` command.
+
+### ARTICLE-PC – File Download
+
+- Connected to FTP server using `article1`.
+- Downloaded `gst_summary.txt` successfully using the `get` command.
+- Attempted to upload `draft.txt`, but the server refused the request because Write permission was disabled.
+
+Observation: FTP upload and download worked according to the configured user permissions.
+
+3. SNMP Configuration
+
+Configured the following on SW-CAFIRM:
+
+hostname SW-CAFIRM
+interface vlan 1
+ip address 192.168.80.2 255.255.255.0
+no shutdown
+snmp-server community cafirm_ro RO
+
+SNMP settings:
+- Community String: cafirm_ro
+- Access: Read Only (RO)
+- SNMP Version: v1
+- Port: 161
+
+4. SNMP GET Verification
+
+Using the MIB Browser on PARTNER-PC, the following SNMP GET requests were tested:
+
+| MIB Object | OID | Result |
+| sysDescr.0 | .1.3.6.1.2.1.1.1.0 | Successful |
+| sysUpTime.0 | .1.3.6.1.2.1.1.3.0 | Successful |
+| sysName.0 | .1.3.6.1.2.1.1.5.0 | Successful |
+| sysLocation.0 | .1.3.6.1.2.1.1.6.0 | Blank value |
+| sysContact.0 | .1.3.6.1.2.1.1.4.0 | Blank value |
+
+Observation: The switch responded successfully to supported SNMP GET requests using the correct community string `cafirm_ro`.
+
+## SNMP Location Verification
+
+- Queried `sysLocation.0` using the MIB Browser.
+- OID: `.1.3.6.1.2.1.1.6.0`
+- Result: Blank value returned.
+- The `snmp-server location Ahmedabad-HO` command was rejected by the Packet Tracer 2960 switch.
+- Therefore, SNMP location could not be configured in the simulator.
+
+**Observation:** The SNMP GET request returned a blank value because the location configuration command was not supported.
+
+
+5. Wrong Community Test
+
+- Changed the Read Community to `wrong_ro`.
+- Performed an SNMP GET request.
+- Result: `SNMP request timed out`.
+- Restored the correct community string `cafirm_ro`.
+
+Observation: The incorrect community string did not receive an SNMP response.
+
+6. Packet Tracer Limitation
+
+The commands below were attempted but rejected by the simulated Cisco 2960 switch:
+
+snmp-server location Ahmedabad-HO
+snmp-server contact CA-Lab-Admin
+
+Both returned `% Invalid input detected`. Therefore, `sysLocation.0` and `sysContact.0` returned blank values. This is a limitation of the simulated switch's supported commands.
+
+7. Configuration Backup
+
+Executed:
+
+copy running-config startup-config
+
+Result: [OK]
+
+The running configuration was successfully saved to startup configuration.
+
+8. Final Verification
+
+1. PARTNER-PC successfully pinged FTP-SRV.
+2. ARTICLE-PC successfully pinged FTP-SRV.
+3. FTP file upload and download were verified.
+4. FTP write permission restriction was verified.
+5. SNMP GET requests for sysDescr, sysName and sysUpTime were successful.
+6. Wrong community test returned a timeout.
+7. Switch configuration was saved successfully.
+
+Result
+
+FTP service and SNMP read-only access were configured and tested successfully in Cisco Packet Tracer. FTP permissions, file transfer operations, SNMP GET requests and incorrect community authentication behavior were verified.
+
+## Conclusion
+
+The CA Firm network was successfully configured with FTP file sharing and SNMP read-only monitoring. The practical also demonstrated FTP access restrictions and SNMP community-based access verification. The unsupported location and contact commands were documented as Packet Tracer simulation limitations.

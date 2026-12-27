@@ -1,0 +1,144 @@
+SCHOOL DNS LAB – PROOF
+
+Project: Fictional CBSE School Network  
+Network: 192.168.70.0/24  
+DNS Server: 192.168.70.10
+
+1. Network Connectivity
+
+All three PCs successfully pinged both servers.
+
+- STAFF-PC → SRV-PORTAL: Successful
+- STAFF-PC → SRV-LIBRARY: Successful
+- LAB-PC → SRV-PORTAL: Successful
+- LAB-PC → SRV-LIBRARY: Successful
+- PRINCIPAL-PC → SRV-PORTAL: Successful
+- PRINCIPAL-PC → SRV-LIBRARY: Successful
+
+2. DNS Records Configuration
+
+| Domain Name | Record Type | IP / Target |
+| portal.school.lab | A | 192.168.70.10 |
+| library.school.lab | A | 192.168.70.11 |
+| www.school.lab | CNAME | portal.school.lab |
+
+3. DNS Verification – STAFF-PC
+
+Command 1:
+nslookup library.school.lab
+
+Output:
+Server: [192.168.70.10]
+Address: 192.168.70.10
+
+Non-authoritative answer:
+Name: library.school.lab
+Address: 192.168.70.11
+
+Command 2:
+nslookup portal.school.lab
+
+Output:
+Server: [192.168.70.10]
+Address: 192.168.70.10
+
+Non-authoritative answer:
+Name: portal.school.lab
+Address: 192.168.70.10
+
+4. DNS Verification – LAB-PC
+
+Command 1:
+nslookup portal.school.lab
+
+Output:
+Server: [192.168.70.10]
+Address: 192.168.70.10
+
+Non-authoritative answer:
+Name: portal.school.lab
+Address: 192.168.70.10
+
+Command 2:
+nslookup library.school.lab
+
+Output:
+Server: [192.168.70.10]
+Address: 192.168.70.10
+
+Non-authoritative answer:
+Name: library.school.lab
+Address: 192.168.70.11
+
+5. DNS Troubleshooting – PRINCIPAL-PC
+
+Test 1: DNS Service OFF
+
+Command:
+nslookup library.school.lab
+
+Output:
+Server: [192.168.70.10]
+Address: 192.168.70.10
+
+DNS request timed out.
+timeout was 15000 milli seconds.
+
+DNS request timed out.
+timeout was 15000 milli seconds.
+
+DNS request timed out.
+timeout was 15000 milli seconds.
+
+Test 2: DNS Service ON
+
+Command:
+nslookup library.school.lab
+
+Output:
+Server: [192.168.70.10]
+Address: 192.168.70.10
+
+Non-authoritative answer:
+Name: library.school.lab
+Address: 192.168.70.11
+
+Test 3: Incorrect Domain Name
+
+Command:
+nslookup libary.school.lab
+
+Output:
+Server: [192.168.70.10]
+Address: 192.168.70.10
+
+*** UnKnown can't find libary.school.lab:
+Non-existent domain.
+
+
+6. PRINCIPAL-PC Portal DNS Verification
+
+Command: 
+nslookup portal.school.lab
+
+Output:
+Server: [192.168.70.10]
+Address: 192.168.70.10
+
+Non-authoritative answer:
+Name: portal.school.lab
+Address: 192.168.70.10
+
+7. HTTP Verification
+
+- http://portal.school.lab – Successfully opened.
+- http://www.school.lab – Successfully opened.
+- http://library.school.lab – Successfully opened.
+
+8. Conclusion
+
+The School DNS Lab was configured using Cisco Packet Tracer.
+
+IP connectivity between all PCs and servers was verified. DNS A records and CNAME records were configured and tested successfully. HTTP webpages were accessed using domain names.
+
+DNS service failure and incorrect domain name resolution were also tested as part of DNS troubleshooting.

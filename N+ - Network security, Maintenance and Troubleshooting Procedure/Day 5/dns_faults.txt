@@ -1,0 +1,117 @@
+Practical 3: DNS Fault Troubleshooting
+
+Objective:
+To identify and troubleshoot two DNS configuration faults in the Surat Textile Showroom Network.
+
+Fault 1: Incorrect DNS A Record
+
+Step 1: Inject the Fault
+
+The DNS A record for stock.surat.lab was changed from 192.168.90.3 to 192.168.90.30 on SRV-SHOP.
+
+Step 2: DNS Lookup Test
+
+Command: nslookup stock.surat.lab
+
+Output:
+Server: 192.168.90.2
+Address: 192.168.90.2
+
+Non-authoritative answer:
+Name: stock.surat.lab
+Address: 192.168.90.30
+
+Observation: The DNS server returned an incorrect IP address for stock.surat.lab.
+
+Step 3: Browser Test
+
+URL: http://stock.surat.lab
+
+Result: The browser request timed out because the domain resolved to an incorrect IP address.
+
+Step 4: Fix the Fault
+
+The DNS A record was restored from 192.168.90.30 to 192.168.90.3.
+
+Command: nslookup stock.surat.lab
+
+Successful Output:
+Server: 192.168.90.2
+Address: 192.168.90.2
+
+Non-authoritative answer:
+Name: stock.surat.lab
+Address: 192.168.90.3
+
+Result: The correct IP address was returned and the stock management webpage opened successfully.
+
+
+Fault 2: Incorrect DNS Server in DHCP Pool
+
+Step 1: Inject the Fault
+
+The DNS Server setting in the DHCP pool was changed from 192.168.90.2 to 192.168.90.20.
+
+Step 2: Release and Renew IP Configuration
+
+Commands:
+ipconfig /release
+ipconfig /renew
+
+Output:
+IP Address       : 192.168.90.50
+Subnet Mask      : 255.255.255.0
+Default Gateway  : 192.168.90.1
+DNS Server       : 192.168.90.20
+
+Observation: The DHCP pool assigned an incorrect DNS server address to the PC.
+
+Step 3: DNS Lookup Test
+
+Command: nslookup stock.surat.lab
+
+Output:
+Server: 192.168.90.20
+Address: 192.168.90.20
+
+DNS request timed out.
+Timeout was 15000 milliseconds.
+
+Observation: DNS resolution failed because the assigned DNS server was incorrect.
+
+Step 4: Browser Test
+
+URL: http://stock.surat.lab
+
+Result: The browser displayed a Host Name Unresolved error because the assigned DNS server could not resolve the domain.
+
+Step 5: Fix the Fault
+
+The DNS Server setting in the DHCP pool was restored from 192.168.90.20 to 192.168.90.2.
+
+The PC configuration was released and renewed again.
+
+Successful Output:
+IP Address       : 192.168.90.50
+Subnet Mask      : 255.255.255.0
+Default Gateway  : 192.168.90.1
+DNS Server       : 192.168.90.2
+
+Step 6: Final DNS Verification
+
+Command: nslookup stock.surat.lab
+
+Successful Output:
+Server: 192.168.90.2
+Address: 192.168.90.2
+
+Non-authoritative answer:
+Name: stock.surat.lab
+Address: 192.168.90.3
+
+Result: DNS resolution was successful and the stock management webpage opened successfully.
+
+
+Conclusion:
+
+Successfully identified and fixed two DNS faults: an incorrect DNS A record and an incorrect DNS server address in the DHCP pool. DNS resolution and website access were verified successfully.

@@ -1,0 +1,94 @@
+Practical 2: DHCP Fault Troubleshooting
+
+Objective:
+To identify and troubleshoot two DHCP configuration faults in the Surat Textile Showroom Network.
+
+Fault 1: DHCP Service Disabled
+
+Step 1: Disable DHCP
+
+The DHCP service was turned OFF on SRV-SHOP.
+
+Step 2: Release IP Configuration
+
+Command: ipconfig /release
+
+Output:
+IP Address       : 0.0.0.0
+Subnet Mask      : 0.0.0.0
+Default Gateway  : 0.0.0.0
+
+Step 3: Renew IP Configuration
+
+Command: ipconfig /renew
+
+Output:
+DHCP request failed.
+DHCP request failed.
+
+
+Observation: The PC could not obtain an IP address because the DHCP service was disabled.
+
+Step 4: Fix the Fault
+
+DHCP service was turned ON on SRV-SHOP.
+
+Command: ipconfig /renew
+
+Successful Output:
+
+IP Address       : 192.168.90.52
+Subnet Mask      : 255.255.255.0
+Default Gateway  : 192.168.90.1
+DNS Server       : 192.168.90.2
+
+
+Result: The PC successfully received its IP configuration.
+
+
+
+Fault 2: Incorrect DHCP Pool Start IP
+
+Step 1: Inject the Fault
+
+The DHCP pool Start IP was changed from 192.168.90.50 to 192.168.91.50.
+
+Step 2: Release IP Configuration
+
+Command: ipconfig /release
+
+Output:
+
+IP Address       : 0.0.0.0
+Subnet Mask      : 0.0.0.0
+Default Gateway  : 0.0.0.0
+
+
+Step 3: Renew IP Configuration
+
+Command: ipconfig /renew
+
+Output:
+DHCP request failed.
+DHCP request failed.
+
+Observation: The PC could not obtain a valid DHCP lease with the incorrect pool Start IP.
+
+Step 4: Fix the Fault
+
+The DHCP pool Start IP was restored to 192.168.90.50.
+
+Command: ipconfig /renew
+
+Successful Output:
+
+IP Address       : 192.168.90.52
+Subnet Mask      : 255.255.255.0
+Default Gateway  : 192.168.90.1
+DNS Server       : 192.168.90.2
+
+Result: The PC successfully received the correct IP configuration.
+
+
+Conclusion:
+Successfully identified and fixed two DHCP faults: a disabled DHCP service and an incorrect DHCP pool Start IP. DHCP address assignment was restored and verified successfully.
